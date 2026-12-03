@@ -6,7 +6,7 @@ This repository provides downloadable SDKs for integrating CatalystPay into your
 ## 📱 SDK Downloads
 
 ### 🤖 Android SDK
-- **Download:** [Android_Frameworks_8.1.3.zip](https://github.com/Catalystpay-LTD/gateway-mobile-sdks/releases/download/8.1.3/Android_Frameworks_8.1.3.zip)
+- **Download:** [Android_Frameworks_8.1.7.zip](https://github.com/Catalystpay-LTD/gateway-mobile-sdks/releases/download/8.1.7/Android_Frameworks_8.1.7.zip)
 - **Release Notes:** [Android SDK Release Notes](https://docs.oppwa.com/integrations/mobile-sdk/release-notes-android)
 
 ### 🍎 iOS SDK
